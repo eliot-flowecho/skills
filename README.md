@@ -35,6 +35,13 @@ look back at real implementations, workarounds, bugs, and feedback to find
 earlier decisions that are now worth reconsidering, without redesigning the
 system for you.
 
+### `/uxdd`
+
+Have an agreed spec and want to build it the way users will meet it? Use
+`/uxdd`, agent will order the plan by the user's journey, build each screen
+together with its backend, and keep every screen in a live preview for your
+approval without stopping development.
+
 ## Credits
 
 Inspired by Matt Pockck's Skills. 
